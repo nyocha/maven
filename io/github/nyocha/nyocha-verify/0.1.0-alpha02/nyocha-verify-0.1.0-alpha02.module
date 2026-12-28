@@ -3,7 +3,7 @@
   "component": {
     "group": "io.github.nyocha",
     "module": "nyocha-verify",
-    "version": "0.1.0-alpha01",
+    "version": "0.1.0-alpha02",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -33,13 +33,13 @@
       ],
       "files": [
         {
-          "name": "nyocha-verify-0.1.0-alpha01.aar",
-          "url": "nyocha-verify-0.1.0-alpha01.aar",
-          "size": 8682484,
-          "sha512": "69a1ac959153893bc84e438e96f586ffa5aa79a0dedc6380cd702e7810711ab36d8d6a98be5e31dcc1f1c8ada70c00a6aa8229eaa7c750ba823ebb20a45ae15b",
-          "sha256": "8f6b796bae9f488af5f1487f7c7281452f539549fba67310c3321d908d6c87de",
-          "sha1": "bd75574210dde20b94ceb815f96ed50739707645",
-          "md5": "26f63e5a4afeaabccb4531538f231df2"
+          "name": "nyocha-verify-0.1.0-alpha02.aar",
+          "url": "nyocha-verify-0.1.0-alpha02.aar",
+          "size": 8682443,
+          "sha512": "928a4e9b4838f44af327fa81b9d1ee2c14314a73d1fc14652cf89b73cc9d33144262b27a4ba4de109e276f579d688049c58ae1ba18f58d0ffc8669de05d7af47",
+          "sha256": "432e0ffebdbd4e67da05dfaa85754b803e5cafe6f8d9881535bb2d286999f00b",
+          "sha1": "461cd1ec3eb21620a9b304f7c6e2291280c1a539",
+          "md5": "8b0b43c9747b8b881d1fea0f8f8cb5fc"
         }
       ]
     },
@@ -69,13 +69,13 @@
       ],
       "files": [
         {
-          "name": "nyocha-verify-0.1.0-alpha01.aar",
-          "url": "nyocha-verify-0.1.0-alpha01.aar",
-          "size": 8682484,
-          "sha512": "69a1ac959153893bc84e438e96f586ffa5aa79a0dedc6380cd702e7810711ab36d8d6a98be5e31dcc1f1c8ada70c00a6aa8229eaa7c750ba823ebb20a45ae15b",
-          "sha256": "8f6b796bae9f488af5f1487f7c7281452f539549fba67310c3321d908d6c87de",
-          "sha1": "bd75574210dde20b94ceb815f96ed50739707645",
-          "md5": "26f63e5a4afeaabccb4531538f231df2"
+          "name": "nyocha-verify-0.1.0-alpha02.aar",
+          "url": "nyocha-verify-0.1.0-alpha02.aar",
+          "size": 8682443,
+          "sha512": "928a4e9b4838f44af327fa81b9d1ee2c14314a73d1fc14652cf89b73cc9d33144262b27a4ba4de109e276f579d688049c58ae1ba18f58d0ffc8669de05d7af47",
+          "sha256": "432e0ffebdbd4e67da05dfaa85754b803e5cafe6f8d9881535bb2d286999f00b",
+          "sha1": "461cd1ec3eb21620a9b304f7c6e2291280c1a539",
+          "md5": "8b0b43c9747b8b881d1fea0f8f8cb5fc"
         }
       ]
     }

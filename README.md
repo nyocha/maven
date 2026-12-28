@@ -15,7 +15,7 @@ dependencyResolutionManagement {
 
 ```kotlin
 // app/build.gradle.kts
-implementation("io.github.nyocha:nyocha-verify:0.1.0-alpha01")
+implementation("io.github.nyocha:nyocha-verify:0.1.0-alpha02")
 ```
 
 The AAR carries the native engine for arm64-v8a, armeabi-v7a and x86_64, plus
