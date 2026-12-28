@@ -9,7 +9,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>io.github.nyocha</groupId>
   <artifactId>nyocha-verify</artifactId>
-  <version>0.1.0-alpha02</version>
+  <version>0.1.0-alpha03</version>
   <packaging>aar</packaging>
   <name>Nyocha Verify</name>
   <description>On-device biometric liveness and presentation-attack detection. Runs fully offline; no frame leaves the device.</description>
@@ -25,6 +25,7 @@
     <developer>
       <id>nyocha</id>
       <name>Nyocha</name>
+      <email>nyochalens@gmail.com</email>
       <url>https://github.com/nyocha/nyocha-verify-releases</url>
     </developer>
   </developers>
