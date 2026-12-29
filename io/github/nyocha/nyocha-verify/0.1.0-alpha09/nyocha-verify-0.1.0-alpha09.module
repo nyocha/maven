@@ -1,0 +1,83 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.nyocha",
+    "module": "nyocha-verify",
+    "version": "0.1.0-alpha09",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nyocha-verify-0.1.0-alpha09.aar",
+          "url": "nyocha-verify-0.1.0-alpha09.aar",
+          "size": 8693929,
+          "sha512": "a9dccd949a0122c396e8939dbc1c309fa4712f41eb68711a60416acfbc513094fee9a8659bf58c5387f70f627d3bcf9af4de439f2c5d66e0f2503b91d2f326e1",
+          "sha256": "bd0f4d5183750c03afbf661afa880eaa022cd08f39aacb43fd82f975ac5d7eec",
+          "sha1": "e6964aab9a5dc984e9ae45eb27d89a0d84384f03",
+          "md5": "8bf3462a59bba010426d3a6a0c633f6c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nyocha-verify-0.1.0-alpha09.aar",
+          "url": "nyocha-verify-0.1.0-alpha09.aar",
+          "size": 8693929,
+          "sha512": "a9dccd949a0122c396e8939dbc1c309fa4712f41eb68711a60416acfbc513094fee9a8659bf58c5387f70f627d3bcf9af4de439f2c5d66e0f2503b91d2f326e1",
+          "sha256": "bd0f4d5183750c03afbf661afa880eaa022cd08f39aacb43fd82f975ac5d7eec",
+          "sha1": "e6964aab9a5dc984e9ae45eb27d89a0d84384f03",
+          "md5": "8bf3462a59bba010426d3a6a0c633f6c"
+        }
+      ]
+    }
+  ]
+}
